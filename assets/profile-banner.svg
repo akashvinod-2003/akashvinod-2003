@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="235" viewBox="0 0 1000 235" role="img" aria-labelledby="title">
+<title id="title">Akash Vinod — Software Developer</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0c1424"/><stop offset="1" stop-color="#101d34"/></linearGradient><linearGradient id="accent"><stop stop-color="#38d9c8"/><stop offset="1" stop-color="#9f9bff"/></linearGradient><pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#7791ba" stroke-opacity=".10"/></pattern></defs>
+<rect x="1" y="1" width="998" height="233" rx="22" fill="url(#bg)" stroke="#344860"/><rect x="2" y="2" width="996" height="231" rx="21" fill="url(#grid)"/><path d="M36 30H964" stroke="url(#accent)" stroke-width="3" stroke-linecap="round"/>
+<text x="43" y="65" fill="#79e6da" font-family="Arial,sans-serif" font-size="15" letter-spacing="3">DEVELOPER PORTFOLIO</text>
+<text x="40" y="124" fill="#f4f7ff" font-family="Arial,sans-serif" font-size="49" font-weight="700">Akash Vinod</text>
+<text x="43" y="160" fill="#c4d4e9" font-family="Arial,sans-serif" font-size="19">Cross-platform apps · Game &amp; XR development · AI</text>
+<text x="43" y="200" fill="#9aaec9" font-family="Arial,sans-serif" font-size="15">C# / .NET  ·  Flutter  ·  Unity  ·  Python</text>
+<g transform="translate(805 66)" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M0 38L33 8M0 38L33 68M96 8L129 38 96 68" stroke="#43dccc" stroke-width="4"/><path d="M80 0L49 76" stroke="#a9a6ff" stroke-width="4"/><path d="M15 101H114" stroke="#405a7d" stroke-width="2"/><circle cx="64" cy="101" r="4" fill="#43dccc" stroke="none"/></g></svg>
